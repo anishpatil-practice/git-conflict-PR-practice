@@ -1,1 +1,1 @@
-console.log("Payment Ready");
+console.log("Frontend feature + Payment Ready");
